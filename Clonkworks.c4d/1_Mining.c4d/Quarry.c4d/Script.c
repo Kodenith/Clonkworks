@@ -31,6 +31,8 @@ public func GetRightestSect(){
 
 global func SetActionAttachment(AttachedVert,OwnVert,Obj){
 	SetActionData(256*OwnVert+AttachedVert,Obj);
+	//im assuming the "Obj" is a quarry section here
+	LocalN("ArchivedActionData",Obj) = 256*OwnVert+AttachedVert;
 }
 
 func SpawnNewBeam(int x) {
@@ -66,11 +68,13 @@ public func NewSectLeft(){
 		Sect = CreateObject(QUA2,0,0,GetOwner());
 		Sect->SetAction("Attached");
 		SetActionTargets(this(),0,Sect);
+		LocalN("ArchivedActionTarget",Sect) = this();
 		SetActionAttachment(LeftVert(),1,Sect);
 	}else{
 		Sect = CreateObject(QUA2,0,0,GetOwner());
 		Sect->SetAction("Attached");
 		SetActionTargets(Obj,0,Sect);
+		LocalN("ArchivedActionTarget",Sect) = Obj;
 		SetActionAttachment(0,1,Sect);
 	}
 	
@@ -94,11 +98,13 @@ public func NewSectRight(){
 	    Sect = CreateObject(QUA2,0,0,GetOwner());
 		Sect->SetAction("Attached");
 		SetActionTargets(this(),0,Sect);
+		LocalN("ArchivedActionTarget",Sect) = this();
 		SetActionAttachment(RightVert(),0,Sect);
 	}else{
 		Sect = CreateObject(QUA2,0,0,GetOwner());
 		Sect->SetAction("Attached");
 		SetActionTargets(Obj,0,Sect);
+		LocalN("ArchivedActionTarget",Sect) = Obj;
 		SetActionAttachment(1,0,Sect);
 	}
 	

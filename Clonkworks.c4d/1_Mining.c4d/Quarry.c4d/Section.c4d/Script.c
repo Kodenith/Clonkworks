@@ -2,6 +2,8 @@
 
 #strict
 local Support;
+local ArchivedActionData;
+local ArchivedActionTarget;
 
 func Initialize() {
   return(1);
@@ -29,4 +31,10 @@ func Incineration(){
 	
 	Incinerate(CreateObject(QUA4));
 	RemoveObject();
+}
+
+//fixes attachment issues using the archived variables, so that quarries remain useable between savegames.
+func UpdateTransferZone(){
+	SetActionData(ArchivedActionData);
+	SetActionTargets(ArchivedActionTarget,0);
 }

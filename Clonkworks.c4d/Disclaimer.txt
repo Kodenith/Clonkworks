@@ -1,0 +1,17 @@
+US:
+Please do not contribute/modify/expand Clonkworks with AI, LLM's, or any sort of Vibecoding. 
+I would like to not associate my projects with this sort of stuff.
+This includes creating your own mods/expansion packs for this mod, please don't use ai in those either - ive made things like the I/O library easy to use so that you can make cool things yourself :)
+Thanks!
+
+DE:
+Bitte tragt nicht dazu bei, Clonkworks mit KI, LLMs oder irgendeiner Art von „Vibecoding“ zu verändern oder zu erweitern.
+Ich möchte meine Projekte nicht mit solchen Dingen in Verbindung bringen.
+Das gilt auch für die Erstellung eigener Mods oder Erweiterungspakete für diesen Mod – bitte verwendet auch darin keine KI. Ich habe Dinge wie die I/O-Bibliothek benutzerfreundlich gestaltet, damit ihr selbst coole Sachen erstellen könnt :)
+Vielen Dank!
+
+PL: (Won't display in editor window right! open file instead)
+Proszê nie kontrybutowaæ, zmieniaæ, lub rozwijaæ Clonkworks u¿ywaj¹æ AI, LLM'ów, lub innych rodzajów sztucznej inteligencji.
+Nie chcê, aby to co robiê by³o z tym powi¹zane.
+Obejmuje to te¿ tworzenie modów i "expansion pack'ów" dla tego moda, proszê nie u¿ywaæ ai tak¿e tutaj - rzeczy takie jak biblioteka I/O s¹ ³atwe, abyœ móg³ tworzyæ fajne rzeczy rêcznie :)
+Dziêkuje bardzo!
