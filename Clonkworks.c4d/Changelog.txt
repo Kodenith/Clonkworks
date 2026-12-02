@@ -1,5 +1,10 @@
 #OFFICIAL CLONKWORKS CHANGELOG#
-[September 20th 2026 - Version 1.2.3] < CURRENT!
+[December 2nd 2026 - Version 1.2.4] < CURRENT!
+* Fixed the Quarry completely breaking once a game is saved and loaded.
+* Replaces distrubution help files with Disclaimer.txt
+* Bon voyage Clonkworks! this is the last update i'll probably do. 
+
+[September 20th 2026 - Version 1.2.3]
 * Fixed bug where gas would cease to spawn from canisters in cave maps.
 * New Ore Deposit: Crystal
 * Added distribution help files, if you wanna modify clonkworks stuff or you wanna take it standalone (and/or tweak it), read the files please.
