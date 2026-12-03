@@ -2,8 +2,8 @@
 
 #strict 2
 
-#include CPT1 // Burgteil - Treppenhausfunktion
-#include IO__ [nowarn]
+#include CPT1 nowarn
+#include IO__ 
 
 /* Burgteil */
 

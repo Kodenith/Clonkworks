@@ -1,5 +1,8 @@
 #OFFICIAL CLONKWORKS CHANGELOG#
-[December 2nd 2026 - Version 1.2.4] < CURRENT!
+[December 3rd 2026 - Version 1.2.4 patch] < CURRENT!
+* small patch, fixed a small error with the knights compatability
+
+[December 2nd 2026 - Version 1.2.4]
 * Fixed the Quarry completely breaking once a game is saved and loaded.
 * Replaces distrubution help files with Disclaimer.txt
 * Bon voyage Clonkworks! this is the last update i'll probably do. 
